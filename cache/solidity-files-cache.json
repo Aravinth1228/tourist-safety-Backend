@@ -1,0 +1,79 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Aravi\\OneDrive\\Desktop\\Final year\\Backend\\contracts\\DigitalID.sol": {
+      "lastModificationDate": 1767772703425,
+      "contentHash": "be1cc3e9165159183448d1abf252f592",
+      "sourceName": "contracts/DigitalID.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "DigitalID"
+      ]
+    },
+    "C:\\Users\\Aravi\\OneDrive\\Desktop\\Final year\\Backend\\contracts\\IncidentRecord.sol": {
+      "lastModificationDate": 1767772722111,
+      "contentHash": "d5a23fa383020e503013a438d42eb78f",
+      "sourceName": "contracts/IncidentRecord.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "IncidentRecord"
+      ]
+    }
+  }
+}
